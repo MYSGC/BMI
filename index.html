@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css">
+  <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+  <title>BMI Calculator (PyScript)</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 32px; color:#222; }
+    .row { margin: 8px 0; }
+    label { display:inline-block; width:130px; }
+    input { padding:6px 8px; width:160px; }
+    button { padding:8px 14px; background:#0077cc; color:#fff; border:none; border-radius:6px; cursor:pointer; }
+    #result { margin-top:18px; font-weight:600; }
+    #whatsapp a { display:inline-block; margin-top:8px; color:green; font-weight:600; }
+  </style>
+</head>
+<body>
+  <h1>BMI Calculator</h1>
+
+  <div class="row">
+    <label for="feet">Height (feet)</label>
+    <input id="feet" type="number" min="0" placeholder="e.g. 5" />
+  </div>
+
+  <div class="row">
+    <label for="inches">Height (inches)</label>
+    <input id="inches" type="number" min="0" max="11" placeholder="e.g. 7" />
+  </div>
+
+  <div class="row">
+    <label for="weight">Weight (kg)</label>
+    <input id="weight" type="number" min="0" step="0.1" placeholder="e.g. 70" />
+  </div>
+
+  <div class="row">
+    <label for="phone">WhatsApp (country code)</label>
+    <input id="phone" type="text" placeholder="e.g. 923001234567" />
+  </div>
+
+  <div class="row">
+    <button py-click="calculate_bmi">Calculate BMI</button>
+  </div>
+
+  <div id="result"></div>
+  <div id="whatsapp"></div>
+
+  <!-- Python logic -->
+  <script type="py" src="main.py" config="pyscript.toml"></script>
+</body>
+</html>

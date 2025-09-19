@@ -1,0 +1,11 @@
+[project]
+name = "bmi-pyscript"
+version = "1.0"
+description = "BMI calculator with WhatsApp share (PyScript)"
+
+[tool.pyscript]
+entrypoint = "main.py"
+
+[tool.pyscript.dependencies]
+# none required for this simple app
+packages = []
